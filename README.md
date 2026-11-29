@@ -318,6 +318,7 @@ Hi there! ❤️ I built multiple profitable products in public and also maintai
 | 🖱️ | [Mouse Hider](https://apps.apple.com/app/id894419721) | Hides the mouse pointer after a pause, on a screen edge or with a shortcut, for a clean screen while reading, presenting or watching. Native macOS app on the Mac App Store, one-time purchase. | **50% OFF** (~~$0.99~~ **$0.49**) on the Mac App Store, applied automatically, no code needed. **Nov 27 – Dec 1, 2026** |
 | 🐢 | [TurtleBar](https://www.turtlebar.app/?ref=p-tb-bf-awesome) | Mac menu bar app that shows the battery time you have left (3h 42m, not 54%), tells you if your MacBook will last until a time you set, and turns on Low Power Mode by itself before you run out. macOS 13+. | **40% OFF**, one-time purchase: ~~$4.99~~ **$2.99**. Applied automatically at checkout, no code needed. **Nov 27 - Dec 6, 2026** |
 | 🎬 | [Screen Charm](https://screencharm.com) | Mac screen recorder with auto-zoom on clicks, smooth cursor, auto captions, vertical exports and 4K export. One-time purchase, lifetime license. | **38% OFF** the one-time lifetime license with code **BLACKFRIDAY2026**: ~~$79~~ **$49**. Until Nov 30, 2026 |
+| 🌿 | [Copyfern](https://copyfern.com) | Native Mac clipboard manager that restarts capture if it stalls, with OCR search and secret detection. One-time purchase, lifetime license. | **35% OFF** the lifetime license with code **CPFBF2026**: ~~$19.99~~ **$12.99**. Until Dec 4, 2026 |
 
 ⬆️ | [Go to Top](#table-of-contents)
 
