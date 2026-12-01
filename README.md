@@ -593,6 +593,7 @@ Hi there! ❤️ I built multiple profitable products in public and also maintai
 
 
 ⬆️ | [Go to Top](#table-of-contents)
+| 🎬 | [Molyin](https://molyin.com/black-friday?utm_source=github_bfcm) | All-in-one AI creation studio for video (Seedance 2.5/2.0, Kling 4.0, Veo 3.1, Wan 3.0), images (GPT Image 2.6, Seedream 5.5), and music (Suno 6) under one credit pool, plus 20+ AI editing tools. | **Extra 20% OFF Annual Plans (up to 60% OFF vs. monthly) & 20% OFF Never-Expire Credit Packs**, auto-applied at checkout (no code needed): Starter Annual ~~$119.88~~ **$95.90/yr** ($7.99/mo), Pro Annual ~~$348~~ **$278.40/yr**, Plus Pack 10k credits ~~$99~~ **$79.20**, Max Pack 33k credits ~~$299~~ **$239.20**. Dec 1 - Dec 8, 2026 (UTC) |
 
 
 ## 🌅 Design Tools
