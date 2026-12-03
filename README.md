@@ -679,6 +679,7 @@ Hi there! ❤️ I built multiple profitable products in public and also maintai
 | 📱 | [AppTrack Ninja](https://apptrack.ninja/pricing?utm_source=awesome-bfcm&utm_medium=deal_list&utm_campaign=bfcm2026) | App Store intelligence and ASO for indie developers: new and trending apps, keyword popularity and ranks, publisher portfolios, app transfers and competitors' Apple Search Ads, plus an MCP server for Claude and Cursor. Free plan available. | **Lifetime Pro for $89**, one payment (normally $69.99/year), no code needed. Until Nov 30, 2026 |
 | 🔗 | [refer.is](https://refer.is/pricing?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bfcm-2026) | Link shortener with QR codes and click analytics: custom domains, password protection, geo/device targeting, cloaking, UTM builder and API. Free plan available. | **30% OFF** all plans with code **BF2026**: Pro ~~$168~~ **$117.60**/yr, Business ~~$468~~ **$327.60**/yr. New customers, until Dec 1, 2026. |
 
+| 🌱 | [AgentCeres](https://agentceres.com/pricing) | One AI team for small businesses that builds and hosts your website, then handles SEO, social posts, Google Ads and sales outreach. You approve posts, emails and ads by default. Free plan available. | **Up to 60% OFF** the first 3 months, no code needed: Basic ~~$15~~ **$9**/mo, Pro ~~$39~~ **$19.50**/mo, Business ~~$99~~ **$39.60**/mo. On annual plans the offer price covers the whole first year. New customers, until Dec 5, 2026 (11:59 pm PT). |
 
 ⬆️ | [Go to Top](#table-of-contents)
 
