@@ -7,6 +7,7 @@
  subscribers!
 
 Feel free to add your app's deal below [with a Pull Request](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday/issues/2352).
+| 🦦 | [Ottay Day](https://ottayday.com) | On-device AI daily planner, Strict Wake-Up Mode alarm, and focus timer with an otter companion for iPhone, iPad, and Mac. | **50% OFF Ottay+ Annual** (first year ~~$59.99~~ **$29.99 USD**) with code **XMAS50** ([redeem](https://apps.apple.com/redeem?ctx=offercodes&id=6804350032&code=XMAS50)), plus **4 Free Christmas Themes** in-app through **Jan 5, 2027**. |
 
 > ⭐ **Please star this repo** so it gets on the GitHub Trending page, and everyone's deal gets more views!
 
