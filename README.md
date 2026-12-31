@@ -597,6 +597,8 @@ Hi there! ❤️ I built multiple profitable products in public and also maintai
 ⬆️ | [Go to Top](#table-of-contents)
 
 
+| 📦 | [WareRushAI](https://warerushai.com/vs/billbee) | AI-powered omnichannel e-commerce ERP, automated EU VAT invoicing, real-time inventory sync across 165+ marketplaces, and 60+ courier labels (0% GMV commission, Billbee alternative). | **Free Forever Starter tier** + **20% OFF** annual plans |
+
 ## 🌅 Design Tools
 
 |  | Name | Description | Discount Code & Terms |
